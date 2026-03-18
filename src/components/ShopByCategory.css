@@ -1,0 +1,147 @@
+.category-section {
+	padding-top: 2rem;
+	padding-bottom: 2rem;
+}
+
+@media (max-width: 576px) {
+	.category-section {
+		padding-top: 0.75rem;
+		padding-bottom: 0.75rem;
+	}
+}
+.category-heading {
+	font-weight: 800;
+	font-size: 2rem;
+	margin-bottom: 1.25rem;
+	text-align: center;
+	letter-spacing: 0.5px;
+	line-height: 1.2;
+	color: #000;
+	position: relative;
+}
+
+.category-heading::after {
+	content: "";
+	display: block;
+	width: 120px;
+	height: 4px;
+	margin: 10px auto 0;
+	border-radius: 4px;
+	background: #000;
+}
+
+.category-card {
+	will-change: auto;
+	transform: none !important;
+}
+
+.category-card:hover {
+	transform: none !important;
+}
+
+.category-card-imgwrap {
+	height: 210px; /* default stable height */
+}
+
+.category-card-img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: contain;
+	background-color: #fff;
+	transition: none !important; /* avoid image shake */
+}
+
+@media (min-width: 576px) {
+	.category-heading {
+		font-size: 2.25rem;
+	}
+}
+
+@media (min-width: 992px) {
+	.category-heading {
+		font-size: 2.5rem;
+	}
+}
+
+@media (max-width: 576px) {
+	.category-heading {
+		font-size: 1.5rem;
+		white-space: nowrap;
+	}
+
+	.category-card {
+		border-radius: 10px !important;
+		transform: none !important; /* reduce motion on small screens */
+	}
+
+	.category-card-imgwrap {
+		height: 150px !important; /* reduce image height for elegance */
+	}
+
+	.category-card-title {
+		font-size: 14px !important; /* smaller, cleaner text */
+	}
+}
+
+/* Horizontal scroll layout for categories */
+.category-scroll {
+	display: flex;
+	overflow-x: auto;
+	gap: 16px;
+	padding-bottom: 8px;
+	scroll-snap-type: x mandatory;
+}
+
+.category-scroll::-webkit-scrollbar {
+	height: 8px;
+}
+
+.category-scroll::-webkit-scrollbar-thumb {
+	background: rgba(0,0,0,0.2);
+	border-radius: 4px;
+}
+
+.category-item {
+	flex: 0 0 auto;
+	width: 320px;
+	scroll-snap-align: start;
+}
+
+@media (max-width: 576px) {
+	.category-item {
+		width: 260px;
+	}
+}
+
+/* Horizontal scroll layout for product carousels (Trending, etc.) */
+.product-scroll {
+	display: flex;
+	overflow-x: auto;
+	gap: 16px;
+	padding-bottom: 8px;
+	scroll-snap-type: x mandatory;
+}
+
+.product-scroll::-webkit-scrollbar {
+	height: 8px;
+}
+
+.product-scroll::-webkit-scrollbar-thumb {
+	background: rgba(0,0,0,0.2);
+	border-radius: 4px;
+}
+
+.product-item {
+	flex: 0 0 auto;
+	width: 260px; /* smaller cards */
+	scroll-snap-align: start;
+}
+
+@media (max-width: 576px) {
+	.product-item {
+		width: 220px;
+	}
+}
+
+

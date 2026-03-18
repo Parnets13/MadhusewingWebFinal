@@ -1,0 +1,48 @@
+/* Add this at the top of your global.css */
+body {
+  background-color: #25A1D5;
+}
+
+/* Add this to make the product card stand out against the background */
+.container {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  padding: 2rem;
+}
+
+/* Product page specific styles */
+.cursor-pointer {
+  cursor: pointer;
+}
+
+/* Make images responsive */
+.img-fluid {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Thumbnail hover effect */
+.thumbnail:hover {
+  border-color: var(--bs-primary);
+}
+
+/* Custom tab styles */
+.nav-tabs .nav-link {
+  color: var(--bs-secondary);
+}
+
+.nav-tabs .nav-link.active {
+  color: var(--bs-primary);
+  font-weight: 500;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+} 

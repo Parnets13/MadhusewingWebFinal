@@ -1,0 +1,34 @@
+.sale-banner-img {
+	width: 95%;
+	max-width: 1400px;
+	height: auto;
+	border-radius: 10px;
+	box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+@media (min-width: 576px) {
+	.sale-banner-img {
+		width: 90%;
+	}
+}
+
+@media (min-width: 768px) {
+	.sale-banner-img {
+		width: 80%;
+	}
+}
+
+@media (min-width: 992px) {
+	.sale-banner-img {
+		width: 65%;
+	}
+}
+
+@media (min-width: 1200px) {
+	.sale-banner-img {
+		width: 60%;
+	}
+}
+
+
+

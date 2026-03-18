@@ -1,0 +1,254 @@
+.success-card {
+  animation: slideUp 0.6s ease-out;
+  overflow: visible;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Checkmark Animation */
+.success-animation {
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.checkmark-circle {
+  position: relative;
+  display: inline-block;
+}
+
+.checkmark-circle-bg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, rgba(76, 175, 80, 0.1) 0%, rgba(129, 199, 132, 0.2) 100%);
+  animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: translate(-50%, -50%) scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: translate(-50%, -50%) scale(1.1);
+    opacity: 0.8;
+  }
+}
+
+.checkmark-ring {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 3px solid #4CAF50;
+  animation: ringExpand 1s ease-out forwards;
+  opacity: 0;
+}
+
+.checkmark-ring.ring-2 {
+  animation-delay: 0.2s;
+}
+
+.checkmark-ring.ring-3 {
+  animation-delay: 0.4s;
+}
+
+@keyframes ringExpand {
+  0% {
+    transform: translate(-50%, -50%) scale(0.5);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(2);
+    opacity: 0;
+  }
+}
+
+.checkmark-icon {
+  color: #4CAF50;
+  animation: checkmarkBounce 0.6s ease-out 0.3s both, checkmarkPulse 2s ease-in-out 1s infinite;
+  filter: drop-shadow(0 4px 8px rgba(76, 175, 80, 0.3));
+}
+
+@keyframes checkmarkBounce {
+  0% {
+    transform: scale(0) rotate(-45deg);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.2) rotate(10deg);
+  }
+  70% {
+    transform: scale(0.9) rotate(-5deg);
+  }
+  100% {
+    transform: scale(1) rotate(0deg);
+    opacity: 1;
+  }
+}
+
+@keyframes checkmarkPulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+/* Sparkles */
+.sparkles {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  pointer-events: none;
+  overflow: visible;
+}
+
+.sparkle {
+  position: absolute;
+  color: #FFD700;
+  animation: sparkle 1.5s ease-in-out infinite;
+}
+
+.sparkle-1 {
+  top: 10%;
+  left: 15%;
+  font-size: 1.2rem;
+  animation-delay: 0s;
+}
+
+.sparkle-2 {
+  top: 15%;
+  right: 20%;
+  font-size: 0.9rem;
+  animation-delay: 0.3s;
+}
+
+.sparkle-3 {
+  top: 35%;
+  left: 10%;
+  font-size: 1.4rem;
+  animation-delay: 0.6s;
+}
+
+.sparkle-4 {
+  top: 30%;
+  right: 15%;
+  font-size: 1rem;
+  animation-delay: 0.9s;
+}
+
+@keyframes sparkle {
+  0%, 100% {
+    opacity: 0.3;
+    transform: scale(0.8) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.2) rotate(180deg);
+  }
+}
+
+/* Success Text */
+.success-text-container {
+  animation: fadeInUp 0.6s ease-out 0.5s both;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.success-title {
+  font-weight: 700;
+  font-size: 2rem;
+}
+
+.success-message {
+  font-size: 1.1rem;
+}
+
+.transaction-id {
+  font-size: 0.85rem;
+  color: #999;
+  margin-top: 15px;
+}
+
+.transaction-id code {
+  background: #f5f5f5;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+}
+
+/* Buttons */
+.button-container {
+  animation: fadeInUp 0.6s ease-out 0.8s both;
+}
+
+.view-orders-btn {
+  padding: 12px 24px;
+  font-weight: 600;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+}
+
+.view-orders-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(76, 175, 80, 0.4);
+}
+
+.continue-shopping-btn {
+  padding: 12px 24px;
+  font-weight: 600;
+  border-radius: 30px;
+  transition: all 0.3s ease;
+}
+
+.continue-shopping-btn:hover {
+  transform: translateY(-2px);
+  background-color: #4CAF50;
+  color: white;
+}
+
+/* Error Icon Animation */
+.error-icon-container {
+  animation: shake 0.5s ease-in-out;
+}
+
+@keyframes shake {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  20%, 60% {
+    transform: translateX(-10px);
+  }
+  40%, 80% {
+    transform: translateX(10px);
+  }
+}

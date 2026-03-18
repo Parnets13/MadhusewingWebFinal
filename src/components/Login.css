@@ -1,0 +1,63 @@
+.login-page {
+	min-height: 100vh;
+	background: #fff;
+}
+
+.login-row {
+	min-height: 100vh;
+}
+
+.login-visual {
+	background: transparent; /* remove background shadow/gradient */
+}
+
+.login-gif {
+	max-width: 420px; /* reduce animation size */
+	width: 60%;
+	height: auto;
+}
+
+.login-card {
+	border-radius: 14px;
+	box-shadow: none !important; /* remove card shadow */
+}
+
+.login-title {
+	font-weight: 800;
+	font-size: clamp(1.8rem, 3vw, 2.4rem);
+}
+
+.login-subtitle {
+	color: #6c757d;
+}
+
+.login-btn {
+	background-color: #25a1d5 !important; /* same as banner Buy Now */
+	border: none !important;
+	padding: 12px 16px;
+	font-weight: 700;
+}
+
+@media (min-width: 992px) {
+	.login-visual {
+		margin-top: 94px; /* add more top space on large screens */
+	}
+}
+
+@media (max-width: 576px) {
+	.login-row {
+		min-height: auto;
+		padding-top: 16px;
+		padding-bottom: 24px;
+	}
+	.login-gif {
+		max-width: 320px;
+		width: 80%;
+	}
+	.login-visual {
+		margin-top: 74px; /* add space from top */
+		margin-bottom: 12px;
+	}
+}
+
+

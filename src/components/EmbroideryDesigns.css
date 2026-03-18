@@ -1,0 +1,70 @@
+.embroidery-designs-container {
+  min-height: 60vh;
+}
+
+.design-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.design-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2) !important;
+}
+
+.design-image-container {
+  height: 250px;
+  overflow: hidden;
+  background-color: #000;
+}
+
+.design-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.design-card:hover .design-image {
+  transform: scale(1.05);
+}
+
+.no-image-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f0f0f0;
+  color: #999;
+}
+
+.design-code {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.design-name {
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.design-dimensions span {
+  display: inline-block;
+}
+
+.price-section {
+  border-top: 1px solid #eee;
+  padding-top: 10px;
+}
+
+.current-price {
+  font-size: 1.2rem;
+}
+
+.original-price {
+  font-size: 0.9rem;
+}

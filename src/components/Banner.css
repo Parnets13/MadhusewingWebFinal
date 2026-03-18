@@ -1,0 +1,171 @@
+.banner-container {
+    position: relative;
+    width: 100%;
+    height: 600px;
+    overflow: hidden;  
+    background-color: #fff;
+}
+
+.banner-background {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; /* default for smaller screens */
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+
+}
+
+.banner-content {
+    position: absolute;
+    top: 25%;
+
+    transform: translateY(-50%);
+    color: white;
+    z-index: 2;
+    max-width: 50%;
+
+    padding: 30px;
+    border-radius: 15px; 
+
+    animation: bounceDrop 1s ease-out forwards;
+}
+
+@keyframes bounceDrop {
+    0% {
+        opacity: 0;
+        transform: translateY(-200px);
+    }
+
+    60% {
+        opacity: 1;
+        transform: translateY(30px);
+    }
+
+    80% {
+        transform: translateY(-10px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+/* Remove side gaps on larger screens by covering full width */
+@media (min-width: 992px) {
+    .banner-background {
+        object-fit: cover;
+    }
+}
+
+.highlight-badge {
+    background-color: #ff5c8a;
+    color: white;
+    padding: 6px 16px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 0.85rem;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.banner-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 15px;   
+    color:black;
+    display: -webkit-box;
+    -webkit-line-clamp: 3; /* clamp to 3 lines */
+    line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: normal;
+}
+
+.banner-description {
+    font-size: 1.2rem;
+    color:black;
+    line-height: 1.6;
+}
+
+.banner-button {
+    background-color: #25a1d5 !important;
+    border: none;
+    padding: 12px 24px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    margin-top: 20px;
+}
+
+.banner-button:hover {
+    transform: scale(1.05);
+    background-color: #1c90c0 !important;
+}
+
+@media (max-width: 768px) {
+    .banner-content {
+        max-width: 95%;
+        padding: 20px;
+        /* top: 35%; */
+    }
+
+    .banner-title {
+        font-size: 1.8rem;
+    }
+
+    .banner-description {
+        font-size: 1.05rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .banner-container {
+        height: auto; /* let image decide height */
+        margin-top: 90px; /* provide space under header */
+        margin-bottom: 0;
+        background-color: #fff;
+        overflow: hidden;
+    }
+    .banner-background {
+        position: static; /* take image out of absolute positioning */
+        display: block;
+        width: 100%;
+        height: auto; /* keep aspect ratio */
+        object-fit: contain;
+        background-color: #fff;
+    }
+
+    .banner-content {
+        max-width: 95%;
+        left: 2.5%;
+        padding: 15px;
+        /* top: 40%; */
+    }
+
+    .banner-title {
+        font-size: 1rem; /* smaller title on mobile */
+        line-height: 1.2;
+    }
+
+    .banner-description {
+        font-size: 0.95rem;
+    }
+
+    /* Hide only description and badge on small screens */
+    .banner-description,
+    .highlight-badge {
+        display: none !important;
+    }
+
+    /* Make button smaller on mobile */
+    .banner-button {
+        display: inline-block;
+        padding: 8px 14px;
+        font-size: 0.9rem;
+        margin-top: 10px;
+    }
+}

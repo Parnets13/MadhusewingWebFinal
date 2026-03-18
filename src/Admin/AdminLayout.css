@@ -1,0 +1,23 @@
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    /* background-color: #007bff; */
+    /* Sidebar blue color */      
+        background-color: #f8f9fa;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 20px;
+    color: white;
+}
+
+.content {
+    margin-left: 250px;
+
+    padding: 20px;
+    background-color: #f8f9fa;
+
+    height: 100vh;
+    width: calc(100% - 250px);
+    overflow: auto;
+}
